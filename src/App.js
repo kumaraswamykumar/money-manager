@@ -1,25 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom"
+import AppLayout from "./components/AppLayout"
 
-function App() {
+import Dashboard from "./pages/Dashboard"
+import Transactions from "./pages/Transactions"
+import AddTransaction from "./pages/AddTransaction"
+import EditTransaction from "./pages/EditTransaction"
+import Profile from "./pages/Profile"
+import Admin from "./pages/Admin"
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <AppLayout>
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/transactions" element={<Transactions />} />
+        <Route path="/add" element={<AddTransaction />} />
+        <Route path="/edit" element={<EditTransaction />} />
+        <Route path="/profile" element={<Profile />} />
+        <Route path="/admin" element={<Admin />} />
+      </Routes>
+    </AppLayout>
+  )
 }
-
-export default App;

@@ -1,0 +1,37 @@
+/* Sidebar styles */
+.sidebar {
+  width: 30%;
+  background-color: #1b1f27;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.sidebar .logo {
+  padding: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sidebar .menu {
+  flex: 1;
+  padding: 20px;
+}
+
+.sidebar .menu-item {
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.sidebar .menu-item:hover {
+  color: #ffb703;
+}
+
+.sidebar .user-info {
+  padding: 20px;
+  font-size: 0.9rem;
+  border-top: 1px solid #333;
+}
